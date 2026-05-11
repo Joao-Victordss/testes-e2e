@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+coverage
+cypress/videos
+cypress/screenshots
+.env
+.env.local
+*.log
+Aula 11 - Trabalho Testes E2E-1.pdf
+Aula 11 - Trabalho Testes E2E-1.pdf:Zone.Identifier
+Aula 11 - Trabalho Testes E2E-1.pdfZone.Identifier
