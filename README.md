@@ -7,7 +7,7 @@ Aplicação simples de login com frontend em Next.js, backend em NestJS, banco P
 - `apps/web`: frontend Next.js com página de login e página home.
 - `apps/api`: API NestJS com endpoint `POST /login`.
 - `prisma`: schema e seed do banco.
-- `cypress/e2e`: testes obrigatórios do enunciado.
+- `cypress/e2e`: testes.
 
 ## Credenciais de teste
 
