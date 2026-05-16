@@ -32,7 +32,9 @@ describe("Fluxo de autenticação", () => {
   });
 
   it("exibe mensagens de obrigatoriedade dos campos", () => {
-    cy.get("[data-cy=login-form]").submit();
+    cy.get("[data-cy=email-input]").click();
+    cy.get("[data-cy=password-input]").click();
+    cy.get("body").click(0, 0);
 
     cy.contains("E-mail é obrigatório").should("be.visible");
     cy.contains("Senha é obrigatória").should("be.visible");

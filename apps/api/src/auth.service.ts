@@ -1,4 +1,4 @@
-import { Injectable } from "@nestjs/common";
+import { Inject, Injectable } from "@nestjs/common";
 import { PrismaService } from "./prisma.service";
 
 type LoginResult =
@@ -17,7 +17,7 @@ type LoginResult =
 
 @Injectable()
 export class AuthService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(@Inject(PrismaService) private readonly prisma: PrismaService) {}
 
   async login(email?: string, password?: string): Promise<LoginResult> {
     if (!email?.trim() || !password?.trim()) {

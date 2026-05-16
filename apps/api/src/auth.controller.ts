@@ -3,6 +3,7 @@ import {
   Body,
   Controller,
   HttpCode,
+  Inject,
   Post,
   UnauthorizedException
 } from "@nestjs/common";
@@ -15,7 +16,7 @@ type LoginBody = {
 
 @Controller()
 export class AuthController {
-  constructor(private readonly authService: AuthService) {}
+  constructor(@Inject(AuthService) private readonly authService: AuthService) {}
 
   @Post("login")
   @HttpCode(200)
